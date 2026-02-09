@@ -9,8 +9,8 @@ repositories:
     version: main
   core/autoware_core:
     type: git
-    url: https://github.com/autowarefoundation/autoware_core.git
-    version: main
+    url: https://github.com/tier4/autoware_core.git
+    version: autoware-system-designer
   core/autoware_utils: # TODO(mitsudome-r): Remove this repository entry when https://github.com/autowarefoundation/autoware/pull/5700 is merged.
     type: git
     url: https://github.com/autowarefoundation/autoware_utils.git
